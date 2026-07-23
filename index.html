@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memory Match Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>🧠 Memory Match Game</h1>
+
+        <div class="stats-bar">
+            <div class="stat-box">
+                <span class="stat-label">Moves</span>
+                <span id="moves">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Time</span>
+                <span id="timer">00:00</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Best Time</span>
+                <span id="bestTime">--:--</span>
+            </div>
+        </div>
+
+        <button id="restartBtn">🔄 New Game</button>
+
+        <div id="gameBoard" class="game-board"></div>
+
+        <div id="winMessage" class="win-message hidden">
+            🎉 Congratulations! You Won! 🎉
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
